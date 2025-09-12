@@ -1,8 +1,6 @@
-import sys, os
-sys.path.append(os.path.dirname(__file__))
+
 
 import streamlit as st
-from utils.db_connection import init_db
 from pages import home, live_matches, top_stats, sql_queries, crud_operations
 
 
@@ -46,3 +44,4 @@ def main():
 
 if __name__ == "__main__":
     main()
+
